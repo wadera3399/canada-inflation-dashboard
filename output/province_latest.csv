@@ -1,0 +1,11 @@
+ref_date,geography,product,cpi_value,yoy_pct,mom_pct
+2026-11-01,Nova Scotia,All-items,177.0,4.67,-1.01
+2026-11-01,Prince Edward Island,All-items,174.9,3.98,-0.96
+2026-11-01,Newfoundland and Labrador,All-items,171.7,3.68,-0.92
+2026-11-01,New Brunswick,All-items,171.6,3.44,-0.81
+2026-11-01,Manitoba,All-items,171.8,3.18,-0.81
+2026-11-01,Quebec,All-items,167.2,2.83,-0.71
+2026-11-01,Saskatchewan,All-items,171.2,2.7,-1.04
+2026-11-01,Alberta,All-items,178.0,2.65,-0.56
+2026-11-01,Ontario,All-items,169.7,1.86,-0.53
+2026-11-01,British Columbia,All-items,162.4,1.82,-0.61

@@ -1,0 +1,1145 @@
+ref_date,geography,product,cpi_value,yoy_pct,mom_pct
+2015-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",149.9,6.39,0.54
+2015-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",150.3,5.18,0.27
+2015-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",150.7,3.72,0.27
+2015-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",151.4,4.34,0.46
+2015-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",151.9,3.9,0.33
+2015-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",152.1,3.68,0.13
+2015-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",152.2,3.47,0.07
+2015-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",152.6,2.83,0.26
+2015-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",152.9,2.96,0.2
+2015-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",152.9,2.48,0.0
+2015-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",153.8,2.95,0.59
+2015-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",153.5,2.95,-0.2
+2016-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",154.5,3.07,0.65
+2016-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",155.2,3.26,0.45
+2016-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",156.2,3.65,0.64
+2016-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",156.5,3.37,0.19
+2016-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",156.8,3.23,0.19
+2016-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",156.7,3.02,-0.06
+2016-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",157.1,3.22,0.26
+2016-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",157.3,3.08,0.13
+2016-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",157.7,3.14,0.25
+2016-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",158.1,3.4,0.25
+2016-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",158.0,2.73,-0.06
+2016-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",157.8,2.8,-0.13
+2017-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",158.7,2.72,0.57
+2017-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",159.2,2.58,0.32
+2017-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",159.7,2.24,0.31
+2017-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",160.1,2.3,0.25
+2017-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",160.7,2.49,0.37
+2017-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",161.2,2.87,0.31
+2017-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",161.7,2.93,0.31
+2017-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",162.0,2.99,0.19
+2017-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",162.5,3.04,0.31
+2017-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",162.4,2.72,-0.06
+2017-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",162.5,2.85,0.06
+2017-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",162.2,2.79,-0.18
+2018-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",163.2,2.84,0.62
+2018-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",164.1,3.08,0.55
+2018-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",166.0,3.94,1.16
+2018-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",167.9,4.87,1.14
+2018-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",168.1,4.6,0.12
+2018-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",168.9,4.78,0.48
+2018-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",169.0,4.51,0.06
+2018-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",169.5,4.63,0.3
+2018-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",169.7,4.43,0.12
+2018-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",169.7,4.5,0.0
+2018-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",169.9,4.55,0.12
+2018-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",169.3,4.38,-0.35
+2019-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",170.6,4.53,0.77
+2019-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",170.9,4.14,0.18
+2019-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",170.9,2.95,0.0
+2019-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.3,2.03,0.23
+2019-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.7,2.14,0.23
+2019-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.2,1.36,-0.29
+2019-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.0,1.18,-0.12
+2019-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.1,0.94,0.06
+2019-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",170.9,0.71,-0.12
+2019-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.3,0.94,0.23
+2019-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.0,1.24,0.41
+2019-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",170.0,0.41,-1.16
+2020-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.4,0.47,0.82
+2020-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.4,0.29,0.0
+2020-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.5,0.35,0.06
+2020-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.1,0.47,0.35
+2020-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.1,0.23,0.0
+2020-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.2,0.58,0.06
+2020-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.0,0.58,-0.12
+2020-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.8,0.41,-0.12
+2020-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.1,0.7,0.17
+2020-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.5,0.7,0.23
+2020-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.1,0.06,-0.23
+2020-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",171.4,0.82,-0.41
+2021-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",172.5,0.64,0.64
+2021-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",173.2,1.05,0.41
+2021-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",173.6,1.22,0.23
+2021-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",174.4,1.34,0.46
+2021-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",175.2,1.8,0.46
+2021-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",175.5,1.92,0.17
+2021-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",175.0,1.74,-0.28
+2021-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",176.2,2.56,0.69
+2021-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",175.8,2.15,-0.23
+2021-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",176.2,2.14,0.23
+2021-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",176.6,2.61,0.23
+2021-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",175.7,2.51,-0.51
+2022-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",178.2,3.3,1.42
+2022-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",178.5,3.06,0.17
+2022-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",179.3,3.28,0.45
+2022-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",179.8,3.1,0.28
+2022-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",180.4,2.97,0.33
+2022-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",180.7,2.96,0.17
+2022-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",181.6,3.77,0.5
+2022-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",182.4,3.52,0.44
+2022-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",182.4,3.75,0.0
+2022-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",183.5,4.14,0.6
+2022-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",184.5,4.47,0.54
+2022-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",184.2,4.84,-0.16
+2023-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",186.5,4.66,1.25
+2023-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",187.3,4.93,0.43
+2023-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",189.0,5.41,0.91
+2023-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",189.4,5.34,0.21
+2023-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",190.3,5.49,0.48
+2023-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",190.5,5.42,0.11
+2023-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",191.2,5.29,0.37
+2023-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",191.9,5.21,0.37
+2023-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",192.0,5.26,0.05
+2023-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",192.2,4.74,0.1
+2023-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",193.0,4.61,0.42
+2023-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",192.1,4.29,-0.47
+2024-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",194.3,4.18,1.15
+2024-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",194.1,3.63,-0.1
+2024-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",195.0,3.17,0.46
+2024-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",195.9,3.43,0.46
+2024-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",196.4,3.21,0.26
+2024-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",196.5,3.15,0.05
+2024-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",196.4,2.72,-0.05
+2024-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",197.9,3.13,0.76
+2024-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",197.8,3.02,-0.05
+2024-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",198.0,3.02,0.1
+2024-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",198.3,2.75,0.15
+2024-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",193.5,0.73,-2.42
+2025-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",192.3,-1.03,-0.62
+2025-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",195.2,0.57,1.51
+2025-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",199.7,2.41,2.31
+2025-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.0,2.09,0.15
+2025-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.4,2.04,0.2
+2025-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.2,1.88,-0.1
+2025-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.1,1.88,-0.05
+2025-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.5,1.31,0.2
+2025-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.8,1.52,0.15
+2025-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",201.0,1.52,0.1
+2025-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",201.1,1.41,0.05
+2025-12-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",200.4,3.57,-0.35
+2026-01-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",201.6,4.84,0.6
+2026-02-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",202.0,3.48,0.2
+2026-03-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",202.2,1.25,0.1
+2026-04-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",202.1,1.05,-0.05
+2026-05-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",203.0,1.3,0.45
+2026-06-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",203.6,1.7,0.3
+2026-07-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",204.1,2.0,0.25
+2026-08-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",203.9,1.7,-0.1
+2026-09-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",204.1,1.64,0.1
+2026-10-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",204.2,1.59,0.05
+2026-11-01,Canada,"Alcoholic beverages, tobacco products and recreational cannabis",204.8,1.84,0.29
+2015-01-01,Canada,Clothing and footwear,91.1,2.13,0.0
+2015-02-01,Canada,Clothing and footwear,93.3,2.53,2.41
+2015-03-01,Canada,Clothing and footwear,96.4,2.55,3.32
+2015-04-01,Canada,Clothing and footwear,96.2,1.26,-0.21
+2015-05-01,Canada,Clothing and footwear,95.0,0.53,-1.25
+2015-06-01,Canada,Clothing and footwear,93.0,0.32,-2.11
+2015-07-01,Canada,Clothing and footwear,93.0,1.31,0.0
+2015-08-01,Canada,Clothing and footwear,94.0,2.06,1.08
+2015-09-01,Canada,Clothing and footwear,96.7,1.15,2.87
+2015-10-01,Canada,Clothing and footwear,97.7,0.83,1.03
+2015-11-01,Canada,Clothing and footwear,96.7,2.11,-1.02
+2015-12-01,Canada,Clothing and footwear,91.7,0.66,-5.17
+2016-01-01,Canada,Clothing and footwear,90.8,-0.33,-0.98
+2016-02-01,Canada,Clothing and footwear,92.1,-1.29,1.43
+2016-03-01,Canada,Clothing and footwear,96.0,-0.41,4.23
+2016-04-01,Canada,Clothing and footwear,96.0,-0.21,0.0
+2016-05-01,Canada,Clothing and footwear,96.0,1.05,0.0
+2016-06-01,Canada,Clothing and footwear,94.1,1.18,-1.98
+2016-07-01,Canada,Clothing and footwear,92.6,-0.43,-1.59
+2016-08-01,Canada,Clothing and footwear,93.6,-0.43,1.08
+2016-09-01,Canada,Clothing and footwear,96.8,0.1,3.42
+2016-10-01,Canada,Clothing and footwear,97.5,-0.2,0.72
+2016-11-01,Canada,Clothing and footwear,95.5,-1.24,-2.05
+2016-12-01,Canada,Clothing and footwear,91.9,0.22,-3.77
+2017-01-01,Canada,Clothing and footwear,91.1,0.33,-0.87
+2017-02-01,Canada,Clothing and footwear,92.9,0.87,1.98
+2017-03-01,Canada,Clothing and footwear,95.1,-0.94,2.37
+2017-04-01,Canada,Clothing and footwear,94.1,-1.98,-1.05
+2017-05-01,Canada,Clothing and footwear,94.6,-1.46,0.53
+2017-06-01,Canada,Clothing and footwear,92.5,-1.7,-2.22
+2017-07-01,Canada,Clothing and footwear,92.5,-0.11,0.0
+2017-08-01,Canada,Clothing and footwear,93.2,-0.43,0.76
+2017-09-01,Canada,Clothing and footwear,94.6,-2.27,1.5
+2017-10-01,Canada,Clothing and footwear,96.0,-1.54,1.48
+2017-11-01,Canada,Clothing and footwear,95.3,-0.21,-0.73
+2017-12-01,Canada,Clothing and footwear,92.4,0.54,-3.04
+2018-01-01,Canada,Clothing and footwear,91.7,0.66,-0.76
+2018-02-01,Canada,Clothing and footwear,93.3,0.43,1.74
+2018-03-01,Canada,Clothing and footwear,95.0,-0.11,1.82
+2018-04-01,Canada,Clothing and footwear,96.2,2.23,1.26
+2018-05-01,Canada,Clothing and footwear,95.4,0.85,-0.83
+2018-06-01,Canada,Clothing and footwear,94.2,1.84,-1.26
+2018-07-01,Canada,Clothing and footwear,93.0,0.54,-1.27
+2018-08-01,Canada,Clothing and footwear,93.7,0.54,0.75
+2018-09-01,Canada,Clothing and footwear,96.0,1.48,2.45
+2018-10-01,Canada,Clothing and footwear,97.2,1.25,1.25
+2018-11-01,Canada,Clothing and footwear,95.9,0.63,-1.34
+2018-12-01,Canada,Clothing and footwear,92.6,0.22,-3.44
+2019-01-01,Canada,Clothing and footwear,92.2,0.55,-0.43
+2019-02-01,Canada,Clothing and footwear,94.8,1.61,2.82
+2019-03-01,Canada,Clothing and footwear,96.4,1.47,1.69
+2019-04-01,Canada,Clothing and footwear,97.2,1.04,0.83
+2019-05-01,Canada,Clothing and footwear,96.7,1.36,-0.51
+2019-06-01,Canada,Clothing and footwear,94.9,0.74,-1.86
+2019-07-01,Canada,Clothing and footwear,94.0,1.08,-0.95
+2019-08-01,Canada,Clothing and footwear,94.7,1.07,0.74
+2019-09-01,Canada,Clothing and footwear,98.5,2.6,4.01
+2019-10-01,Canada,Clothing and footwear,99.4,2.26,0.91
+2019-11-01,Canada,Clothing and footwear,98.5,2.71,-0.91
+2019-12-01,Canada,Clothing and footwear,95.3,2.92,-3.25
+2020-01-01,Canada,Clothing and footwear,95.8,3.9,0.52
+2020-02-01,Canada,Clothing and footwear,97.4,2.74,1.67
+2020-03-01,Canada,Clothing and footwear,99.0,2.7,1.64
+2020-04-01,Canada,Clothing and footwear,93.2,-4.12,-5.86
+2020-05-01,Canada,Clothing and footwear,91.5,-5.38,-1.82
+2020-06-01,Canada,Clothing and footwear,92.4,-2.63,0.98
+2020-07-01,Canada,Clothing and footwear,92.1,-2.02,-0.32
+2020-08-01,Canada,Clothing and footwear,93.5,-1.27,1.52
+2020-09-01,Canada,Clothing and footwear,94.5,-4.06,1.07
+2020-10-01,Canada,Clothing and footwear,95.4,-4.02,0.95
+2020-11-01,Canada,Clothing and footwear,96.2,-2.34,0.84
+2020-12-01,Canada,Clothing and footwear,92.1,-3.36,-4.26
+2021-01-01,Canada,Clothing and footwear,91.9,-4.07,-0.22
+2021-02-01,Canada,Clothing and footwear,92.7,-4.83,0.87
+2021-03-01,Canada,Clothing and footwear,93.7,-5.35,1.08
+2021-04-01,Canada,Clothing and footwear,94.9,1.82,1.28
+2021-05-01,Canada,Clothing and footwear,95.1,3.93,0.21
+2021-06-01,Canada,Clothing and footwear,93.4,1.08,-1.79
+2021-07-01,Canada,Clothing and footwear,93.0,0.98,-0.43
+2021-08-01,Canada,Clothing and footwear,93.3,-0.21,0.32
+2021-09-01,Canada,Clothing and footwear,94.7,0.21,1.5
+2021-10-01,Canada,Clothing and footwear,96.0,0.63,1.37
+2021-11-01,Canada,Clothing and footwear,96.9,0.73,0.94
+2021-12-01,Canada,Clothing and footwear,93.1,1.09,-3.92
+2022-01-01,Canada,Clothing and footwear,93.4,1.63,0.32
+2022-02-01,Canada,Clothing and footwear,93.8,1.19,0.43
+2022-03-01,Canada,Clothing and footwear,94.5,0.85,0.75
+2022-04-01,Canada,Clothing and footwear,95.1,0.21,0.63
+2022-05-01,Canada,Clothing and footwear,97.2,2.21,2.21
+2022-06-01,Canada,Clothing and footwear,95.9,2.68,-1.34
+2022-07-01,Canada,Clothing and footwear,94.3,1.4,-1.67
+2022-08-01,Canada,Clothing and footwear,94.6,1.39,0.32
+2022-09-01,Canada,Clothing and footwear,96.1,1.48,1.59
+2022-10-01,Canada,Clothing and footwear,97.7,1.77,1.66
+2022-11-01,Canada,Clothing and footwear,97.3,0.41,-0.41
+2022-12-01,Canada,Clothing and footwear,94.8,1.83,-2.57
+2023-01-01,Canada,Clothing and footwear,93.8,0.43,-1.05
+2023-02-01,Canada,Clothing and footwear,95.6,1.92,1.92
+2023-03-01,Canada,Clothing and footwear,96.8,2.43,1.26
+2023-04-01,Canada,Clothing and footwear,97.5,2.52,0.72
+2023-05-01,Canada,Clothing and footwear,97.9,0.72,0.41
+2023-06-01,Canada,Clothing and footwear,96.2,0.31,-1.74
+2023-07-01,Canada,Clothing and footwear,95.2,0.95,-1.04
+2023-08-01,Canada,Clothing and footwear,96.2,1.69,1.05
+2023-09-01,Canada,Clothing and footwear,97.1,1.04,0.94
+2023-10-01,Canada,Clothing and footwear,97.2,-0.51,0.1
+2023-11-01,Canada,Clothing and footwear,97.9,0.62,0.72
+2023-12-01,Canada,Clothing and footwear,95.7,0.95,-2.25
+2024-01-01,Canada,Clothing and footwear,92.6,-1.28,-3.24
+2024-02-01,Canada,Clothing and footwear,91.6,-4.18,-1.08
+2024-03-01,Canada,Clothing and footwear,94.2,-2.69,2.84
+2024-04-01,Canada,Clothing and footwear,95.0,-2.56,0.85
+2024-05-01,Canada,Clothing and footwear,95.0,-2.96,0.0
+2024-06-01,Canada,Clothing and footwear,93.2,-3.12,-1.89
+2024-07-01,Canada,Clothing and footwear,92.6,-2.73,-0.64
+2024-08-01,Canada,Clothing and footwear,92.0,-4.37,-0.65
+2024-09-01,Canada,Clothing and footwear,92.8,-4.43,0.87
+2024-10-01,Canada,Clothing and footwear,95.0,-2.26,2.37
+2024-11-01,Canada,Clothing and footwear,94.2,-3.78,-0.84
+2024-12-01,Canada,Clothing and footwear,91.4,-4.49,-2.97
+2025-01-01,Canada,Clothing and footwear,91.4,-1.3,0.0
+2025-02-01,Canada,Clothing and footwear,92.9,1.42,1.64
+2025-03-01,Canada,Clothing and footwear,94.4,0.21,1.61
+2025-04-01,Canada,Clothing and footwear,94.2,-0.84,-0.21
+2025-05-01,Canada,Clothing and footwear,95.5,0.53,1.38
+2025-06-01,Canada,Clothing and footwear,95.1,2.04,-0.42
+2025-07-01,Canada,Clothing and footwear,93.3,0.76,-1.89
+2025-08-01,Canada,Clothing and footwear,93.6,1.74,0.32
+2025-09-01,Canada,Clothing and footwear,93.5,0.75,-0.11
+2025-10-01,Canada,Clothing and footwear,94.7,-0.32,1.28
+2025-11-01,Canada,Clothing and footwear,95.0,0.85,0.32
+2025-12-01,Canada,Clothing and footwear,91.9,0.55,-3.26
+2026-01-01,Canada,Clothing and footwear,92.1,0.77,0.22
+2026-02-01,Canada,Clothing and footwear,93.7,0.86,1.74
+2026-03-01,Canada,Clothing and footwear,94.0,-0.42,0.32
+2026-04-01,Canada,Clothing and footwear,96.1,2.02,2.23
+2026-05-01,Canada,Clothing and footwear,97.3,1.88,1.25
+2026-06-01,Canada,Clothing and footwear,96.5,1.47,-0.82
+2026-07-01,Canada,Clothing and footwear,95.5,2.36,-1.04
+2026-08-01,Canada,Clothing and footwear,94.7,1.18,-0.84
+2026-09-01,Canada,Clothing and footwear,95.1,1.71,0.42
+2026-10-01,Canada,Clothing and footwear,97.3,2.75,2.31
+2026-11-01,Canada,Clothing and footwear,97.6,2.74,0.31
+2015-01-01,Canada,Food,139.1,4.59,1.24
+2015-02-01,Canada,Food,139.5,3.87,0.29
+2015-03-01,Canada,Food,139.5,3.79,0.0
+2015-04-01,Canada,Food,139.4,3.57,-0.07
+2015-05-01,Canada,Food,140.8,3.76,1.0
+2015-06-01,Canada,Food,141.0,3.37,0.14
+2015-07-01,Canada,Food,140.9,3.22,-0.07
+2015-08-01,Canada,Food,140.8,3.61,-0.07
+2015-09-01,Canada,Food,140.3,3.54,-0.36
+2015-10-01,Canada,Food,140.9,4.06,0.43
+2015-11-01,Canada,Food,141.6,3.43,0.5
+2015-12-01,Canada,Food,142.5,3.71,0.64
+2016-01-01,Canada,Food,144.6,3.95,1.47
+2016-02-01,Canada,Food,145.0,3.94,0.28
+2016-03-01,Canada,Food,144.5,3.58,-0.34
+2016-04-01,Canada,Food,143.8,3.16,-0.48
+2016-05-01,Canada,Food,143.3,1.78,-0.35
+2016-06-01,Canada,Food,142.8,1.28,-0.35
+2016-07-01,Canada,Food,143.2,1.63,0.28
+2016-08-01,Canada,Food,142.3,1.07,-0.63
+2016-09-01,Canada,Food,140.4,0.07,-1.34
+2016-10-01,Canada,Food,139.9,-0.71,-0.36
+2016-11-01,Canada,Food,140.6,-0.71,0.5
+2016-12-01,Canada,Food,140.6,-1.33,0.0
+2017-01-01,Canada,Food,141.5,-2.14,0.64
+2017-02-01,Canada,Food,141.7,-2.28,0.14
+2017-03-01,Canada,Food,141.8,-1.87,0.07
+2017-04-01,Canada,Food,142.2,-1.11,0.28
+2017-05-01,Canada,Food,143.1,-0.14,0.63
+2017-06-01,Canada,Food,143.6,0.56,0.35
+2017-07-01,Canada,Food,144.1,0.63,0.35
+2017-08-01,Canada,Food,143.6,0.91,-0.35
+2017-09-01,Canada,Food,142.4,1.42,-0.84
+2017-10-01,Canada,Food,141.7,1.29,-0.49
+2017-11-01,Canada,Food,142.9,1.64,0.85
+2017-12-01,Canada,Food,143.4,1.99,0.35
+2018-01-01,Canada,Food,144.7,2.26,0.91
+2018-02-01,Canada,Food,144.7,2.12,0.0
+2018-03-01,Canada,Food,144.2,1.69,-0.35
+2018-04-01,Canada,Food,144.8,1.83,0.42
+2018-05-01,Canada,Food,144.6,1.05,-0.14
+2018-06-01,Canada,Food,145.6,1.39,0.69
+2018-07-01,Canada,Food,146.1,1.39,0.34
+2018-08-01,Canada,Food,145.9,1.6,-0.14
+2018-09-01,Canada,Food,144.9,1.76,-0.69
+2018-10-01,Canada,Food,144.6,2.05,-0.21
+2018-11-01,Canada,Food,146.1,2.24,1.04
+2018-12-01,Canada,Food,147.5,2.86,0.96
+2019-01-01,Canada,Food,148.7,2.76,0.81
+2019-02-01,Canada,Food,149.3,3.18,0.4
+2019-03-01,Canada,Food,149.4,3.61,0.07
+2019-04-01,Canada,Food,149.0,2.9,-0.27
+2019-05-01,Canada,Food,149.7,3.53,0.47
+2019-06-01,Canada,Food,150.7,3.5,0.67
+2019-07-01,Canada,Food,151.6,3.76,0.6
+2019-08-01,Canada,Food,151.1,3.56,-0.33
+2019-09-01,Canada,Food,150.2,3.66,-0.6
+2019-10-01,Canada,Food,149.9,3.67,-0.2
+2019-11-01,Canada,Food,151.1,3.42,0.8
+2019-12-01,Canada,Food,151.9,2.98,0.53
+2020-01-01,Canada,Food,153.5,3.23,1.05
+2020-02-01,Canada,Food,152.9,2.41,-0.39
+2020-03-01,Canada,Food,152.8,2.28,-0.07
+2020-04-01,Canada,Food,154.0,3.36,0.79
+2020-05-01,Canada,Food,154.3,3.07,0.19
+2020-06-01,Canada,Food,154.8,2.72,0.32
+2020-07-01,Canada,Food,155.0,2.24,0.13
+2020-08-01,Canada,Food,153.8,1.79,-0.77
+2020-09-01,Canada,Food,152.6,1.6,-0.78
+2020-10-01,Canada,Food,153.3,2.27,0.46
+2020-11-01,Canada,Food,153.9,1.85,0.39
+2020-12-01,Canada,Food,153.6,1.12,-0.19
+2021-01-01,Canada,Food,155.0,0.98,0.91
+2021-02-01,Canada,Food,155.6,1.77,0.39
+2021-03-01,Canada,Food,155.5,1.77,-0.06
+2021-04-01,Canada,Food,155.4,0.91,-0.06
+2021-05-01,Canada,Food,156.6,1.49,0.77
+2021-06-01,Canada,Food,156.8,1.29,0.13
+2021-07-01,Canada,Food,157.6,1.68,0.51
+2021-08-01,Canada,Food,158.0,2.73,0.25
+2021-09-01,Canada,Food,158.5,3.87,0.32
+2021-10-01,Canada,Food,159.2,3.85,0.44
+2021-11-01,Canada,Food,160.7,4.42,0.94
+2021-12-01,Canada,Food,161.6,5.21,0.56
+2022-01-01,Canada,Food,163.9,5.74,1.42
+2022-02-01,Canada,Food,166.0,6.68,1.28
+2022-03-01,Canada,Food,167.5,7.72,0.9
+2022-04-01,Canada,Food,169.0,8.75,0.9
+2022-05-01,Canada,Food,170.4,8.81,0.83
+2022-06-01,Canada,Food,170.6,8.8,0.12
+2022-07-01,Canada,Food,172.1,9.2,0.88
+2022-08-01,Canada,Food,173.5,9.81,0.81
+2022-09-01,Canada,Food,174.8,10.28,0.75
+2022-10-01,Canada,Food,175.2,10.05,0.23
+2022-11-01,Canada,Food,177.3,10.33,1.2
+2022-12-01,Canada,Food,177.9,10.09,0.34
+2023-01-01,Canada,Food,181.0,10.43,1.74
+2023-02-01,Canada,Food,182.1,9.7,0.61
+2023-03-01,Canada,Food,182.4,8.9,0.16
+2023-04-01,Canada,Food,183.1,8.34,0.38
+2023-05-01,Canada,Food,184.6,8.33,0.82
+2023-06-01,Canada,Food,184.8,8.32,0.11
+2023-07-01,Canada,Food,185.5,7.79,0.38
+2023-08-01,Canada,Food,185.3,6.8,-0.11
+2023-09-01,Canada,Food,185.2,5.95,-0.05
+2023-10-01,Canada,Food,185.0,5.59,-0.11
+2023-11-01,Canada,Food,186.2,5.02,0.65
+2023-12-01,Canada,Food,186.8,5.0,0.32
+2024-01-01,Canada,Food,188.1,3.92,0.7
+2024-02-01,Canada,Food,188.1,3.29,0.0
+2024-03-01,Canada,Food,187.8,2.96,-0.16
+2024-04-01,Canada,Food,187.4,2.35,-0.21
+2024-05-01,Canada,Food,189.0,2.38,0.85
+2024-06-01,Canada,Food,190.0,2.81,0.53
+2024-07-01,Canada,Food,190.5,2.7,0.26
+2024-08-01,Canada,Food,190.3,2.7,-0.1
+2024-09-01,Canada,Food,190.3,2.75,0.0
+2024-10-01,Canada,Food,190.5,2.97,0.11
+2024-11-01,Canada,Food,191.5,2.85,0.52
+2024-12-01,Canada,Food,188.0,0.64,-1.83
+2025-01-01,Canada,Food,187.0,-0.58,-0.53
+2025-02-01,Canada,Food,190.5,1.28,1.87
+2025-03-01,Canada,Food,193.8,3.19,1.73
+2025-04-01,Canada,Food,194.5,3.79,0.36
+2025-05-01,Canada,Food,195.4,3.39,0.46
+2025-06-01,Canada,Food,195.6,2.95,0.1
+2025-07-01,Canada,Food,196.8,3.31,0.61
+2025-08-01,Canada,Food,196.8,3.42,0.0
+2025-09-01,Canada,Food,197.5,3.78,0.36
+2025-10-01,Canada,Food,196.9,3.36,-0.3
+2025-11-01,Canada,Food,199.5,4.18,1.32
+2025-12-01,Canada,Food,199.7,6.22,0.1
+2026-01-01,Canada,Food,200.7,7.33,0.5
+2026-02-01,Canada,Food,200.8,5.41,0.05
+2026-03-01,Canada,Food,201.5,3.97,0.35
+2026-04-01,Canada,Food,201.3,3.5,-0.1
+2026-05-01,Canada,Food,202.8,3.79,0.75
+2026-06-01,Canada,Food,202.4,3.48,-0.2
+2026-07-01,Canada,Food,202.8,3.05,0.2
+2026-08-01,Canada,Food,202.4,2.85,-0.2
+2026-09-01,Canada,Food,201.8,2.18,-0.3
+2026-10-01,Canada,Food,201.6,2.39,-0.1
+2026-11-01,Canada,Food,203.4,1.95,0.89
+2015-01-01,Canada,Health and personal care,120.0,1.44,0.33
+2015-02-01,Canada,Health and personal care,120.1,1.44,0.08
+2015-03-01,Canada,Health and personal care,119.5,1.19,-0.5
+2015-04-01,Canada,Health and personal care,120.1,1.01,0.5
+2015-05-01,Canada,Health and personal care,120.7,1.26,0.5
+2015-06-01,Canada,Health and personal care,120.5,1.26,-0.17
+2015-07-01,Canada,Health and personal care,120.6,1.43,0.08
+2015-08-01,Canada,Health and personal care,120.5,1.09,-0.08
+2015-09-01,Canada,Health and personal care,120.7,1.17,0.17
+2015-10-01,Canada,Health and personal care,120.7,1.6,0.0
+2015-11-01,Canada,Health and personal care,121.6,1.42,0.75
+2015-12-01,Canada,Health and personal care,121.0,1.17,-0.49
+2016-01-01,Canada,Health and personal care,121.5,1.25,0.41
+2016-02-01,Canada,Health and personal care,121.5,1.17,0.0
+2016-03-01,Canada,Health and personal care,121.4,1.59,-0.08
+2016-04-01,Canada,Health and personal care,122.2,1.75,0.66
+2016-05-01,Canada,Health and personal care,122.3,1.33,0.08
+2016-06-01,Canada,Health and personal care,122.2,1.41,-0.08
+2016-07-01,Canada,Health and personal care,122.0,1.16,-0.16
+2016-08-01,Canada,Health and personal care,122.7,1.83,0.57
+2016-09-01,Canada,Health and personal care,122.4,1.41,-0.24
+2016-10-01,Canada,Health and personal care,122.8,1.74,0.33
+2016-11-01,Canada,Health and personal care,122.9,1.07,0.08
+2016-12-01,Canada,Health and personal care,122.6,1.32,-0.24
+2017-01-01,Canada,Health and personal care,123.4,1.56,0.65
+2017-02-01,Canada,Health and personal care,123.3,1.48,-0.08
+2017-03-01,Canada,Health and personal care,123.5,1.73,0.16
+2017-04-01,Canada,Health and personal care,124.2,1.64,0.57
+2017-05-01,Canada,Health and personal care,124.1,1.47,-0.08
+2017-06-01,Canada,Health and personal care,124.4,1.8,0.24
+2017-07-01,Canada,Health and personal care,124.7,2.21,0.24
+2017-08-01,Canada,Health and personal care,125.0,1.87,0.24
+2017-09-01,Canada,Health and personal care,124.5,1.72,-0.4
+2017-10-01,Canada,Health and personal care,125.3,2.04,0.64
+2017-11-01,Canada,Health and personal care,124.2,1.06,-0.88
+2017-12-01,Canada,Health and personal care,124.4,1.47,0.16
+2018-01-01,Canada,Health and personal care,125.1,1.38,0.56
+2018-02-01,Canada,Health and personal care,125.6,1.87,0.4
+2018-03-01,Canada,Health and personal care,126.3,2.27,0.56
+2018-04-01,Canada,Health and personal care,126.2,1.61,-0.08
+2018-05-01,Canada,Health and personal care,125.9,1.45,-0.24
+2018-06-01,Canada,Health and personal care,126.3,1.53,0.32
+2018-07-01,Canada,Health and personal care,126.1,1.12,-0.16
+2018-08-01,Canada,Health and personal care,126.7,1.36,0.48
+2018-09-01,Canada,Health and personal care,126.1,1.29,-0.47
+2018-10-01,Canada,Health and personal care,126.3,0.8,0.16
+2018-11-01,Canada,Health and personal care,125.1,0.72,-0.95
+2018-12-01,Canada,Health and personal care,125.6,0.96,0.4
+2019-01-01,Canada,Health and personal care,125.9,0.64,0.24
+2019-02-01,Canada,Health and personal care,126.4,0.64,0.4
+2019-03-01,Canada,Health and personal care,126.6,0.24,0.16
+2019-04-01,Canada,Health and personal care,127.1,0.71,0.39
+2019-05-01,Canada,Health and personal care,127.3,1.11,0.16
+2019-06-01,Canada,Health and personal care,127.7,1.11,0.31
+2019-07-01,Canada,Health and personal care,128.0,1.51,0.23
+2019-08-01,Canada,Health and personal care,127.8,0.87,-0.16
+2019-09-01,Canada,Health and personal care,127.8,1.35,0.0
+2019-10-01,Canada,Health and personal care,127.9,1.27,0.08
+2019-11-01,Canada,Health and personal care,128.0,2.32,0.08
+2019-12-01,Canada,Health and personal care,127.9,1.83,-0.08
+2020-01-01,Canada,Health and personal care,128.6,2.14,0.55
+2020-02-01,Canada,Health and personal care,128.8,1.9,0.16
+2020-03-01,Canada,Health and personal care,128.6,1.58,-0.16
+2020-04-01,Canada,Health and personal care,128.7,1.26,0.08
+2020-05-01,Canada,Health and personal care,128.4,0.86,-0.23
+2020-06-01,Canada,Health and personal care,128.3,0.47,-0.08
+2020-07-01,Canada,Health and personal care,128.8,0.63,0.39
+2020-08-01,Canada,Health and personal care,129.6,1.41,0.62
+2020-09-01,Canada,Health and personal care,129.8,1.56,0.15
+2020-10-01,Canada,Health and personal care,130.2,1.8,0.31
+2020-11-01,Canada,Health and personal care,130.6,2.03,0.31
+2020-12-01,Canada,Health and personal care,130.0,1.64,-0.46
+2021-01-01,Canada,Health and personal care,130.3,1.32,0.23
+2021-02-01,Canada,Health and personal care,130.5,1.32,0.15
+2021-03-01,Canada,Health and personal care,130.5,1.48,0.0
+2021-04-01,Canada,Health and personal care,132.5,2.95,1.53
+2021-05-01,Canada,Health and personal care,132.4,3.12,-0.08
+2021-06-01,Canada,Health and personal care,132.6,3.35,0.15
+2021-07-01,Canada,Health and personal care,133.4,3.57,0.6
+2021-08-01,Canada,Health and personal care,133.3,2.85,-0.07
+2021-09-01,Canada,Health and personal care,133.7,3.0,0.3
+2021-10-01,Canada,Health and personal care,133.9,2.84,0.15
+2021-11-01,Canada,Health and personal care,134.1,2.68,0.15
+2021-12-01,Canada,Health and personal care,133.4,2.62,-0.52
+2022-01-01,Canada,Health and personal care,134.1,2.92,0.52
+2022-02-01,Canada,Health and personal care,134.6,3.14,0.37
+2022-03-01,Canada,Health and personal care,134.9,3.37,0.22
+2022-04-01,Canada,Health and personal care,137.0,3.4,1.56
+2022-05-01,Canada,Health and personal care,137.2,3.63,0.15
+2022-06-01,Canada,Health and personal care,137.8,3.92,0.44
+2022-07-01,Canada,Health and personal care,138.6,3.9,0.58
+2022-08-01,Canada,Health and personal care,139.1,4.35,0.36
+2022-09-01,Canada,Health and personal care,139.6,4.41,0.36
+2022-10-01,Canada,Health and personal care,140.4,4.85,0.57
+2022-11-01,Canada,Health and personal care,141.5,5.52,0.78
+2022-12-01,Canada,Health and personal care,141.5,6.07,0.0
+2023-01-01,Canada,Health and personal care,142.4,6.19,0.64
+2023-02-01,Canada,Health and personal care,143.0,6.24,0.42
+2023-03-01,Canada,Health and personal care,143.7,6.52,0.49
+2023-04-01,Canada,Health and personal care,145.7,6.35,1.39
+2023-05-01,Canada,Health and personal care,146.0,6.41,0.21
+2023-06-01,Canada,Health and personal care,146.4,6.24,0.27
+2023-07-01,Canada,Health and personal care,146.6,5.77,0.14
+2023-08-01,Canada,Health and personal care,147.2,5.82,0.41
+2023-09-01,Canada,Health and personal care,147.4,5.59,0.14
+2023-10-01,Canada,Health and personal care,147.3,4.91,-0.07
+2023-11-01,Canada,Health and personal care,147.4,4.17,0.07
+2023-12-01,Canada,Health and personal care,146.7,3.67,-0.47
+2024-01-01,Canada,Health and personal care,147.7,3.72,0.68
+2024-02-01,Canada,Health and personal care,148.4,3.78,0.47
+2024-03-01,Canada,Health and personal care,148.3,3.2,-0.07
+2024-04-01,Canada,Health and personal care,150.0,2.95,1.15
+2024-05-01,Canada,Health and personal care,151.2,3.56,0.8
+2024-06-01,Canada,Health and personal care,150.8,3.01,-0.26
+2024-07-01,Canada,Health and personal care,150.8,2.86,0.0
+2024-08-01,Canada,Health and personal care,151.1,2.65,0.2
+2024-09-01,Canada,Health and personal care,151.9,3.05,0.53
+2024-10-01,Canada,Health and personal care,151.9,3.12,0.0
+2024-11-01,Canada,Health and personal care,151.6,2.85,-0.2
+2024-12-01,Canada,Health and personal care,151.3,3.14,-0.2
+2025-01-01,Canada,Health and personal care,151.1,2.3,-0.13
+2025-02-01,Canada,Health and personal care,151.9,2.36,0.53
+2025-03-01,Canada,Health and personal care,152.0,2.49,0.07
+2025-04-01,Canada,Health and personal care,152.8,1.87,0.53
+2025-05-01,Canada,Health and personal care,154.4,2.12,1.05
+2025-06-01,Canada,Health and personal care,154.8,2.65,0.26
+2025-07-01,Canada,Health and personal care,155.0,2.79,0.13
+2025-08-01,Canada,Health and personal care,155.4,2.85,0.26
+2025-09-01,Canada,Health and personal care,155.8,2.57,0.26
+2025-10-01,Canada,Health and personal care,155.7,2.5,-0.06
+2025-11-01,Canada,Health and personal care,156.1,2.97,0.26
+2025-12-01,Canada,Health and personal care,155.7,2.91,-0.26
+2026-01-01,Canada,Health and personal care,156.1,3.31,0.26
+2026-02-01,Canada,Health and personal care,156.7,3.16,0.38
+2026-03-01,Canada,Health and personal care,157.0,3.29,0.19
+2026-04-01,Canada,Health and personal care,157.9,3.34,0.57
+2026-05-01,Canada,Health and personal care,158.5,2.66,0.38
+2026-06-01,Canada,Health and personal care,158.6,2.45,0.06
+2026-07-01,Canada,Health and personal care,158.6,2.32,0.0
+2026-08-01,Canada,Health and personal care,158.8,2.19,0.13
+2026-09-01,Canada,Health and personal care,158.5,1.73,-0.19
+2026-10-01,Canada,Health and personal care,158.9,2.06,0.25
+2026-11-01,Canada,Health and personal care,158.7,1.67,-0.13
+2015-01-01,Canada,"Household operations, furnishings and equipment",118.0,2.88,0.17
+2015-02-01,Canada,"Household operations, furnishings and equipment",118.9,3.12,0.76
+2015-03-01,Canada,"Household operations, furnishings and equipment",119.4,3.2,0.42
+2015-04-01,Canada,"Household operations, furnishings and equipment",119.7,3.64,0.25
+2015-05-01,Canada,"Household operations, furnishings and equipment",119.7,3.37,0.0
+2015-06-01,Canada,"Household operations, furnishings and equipment",120.0,3.09,0.25
+2015-07-01,Canada,"Household operations, furnishings and equipment",120.1,3.27,0.08
+2015-08-01,Canada,"Household operations, furnishings and equipment",120.4,2.47,0.25
+2015-09-01,Canada,"Household operations, furnishings and equipment",120.5,2.47,0.08
+2015-10-01,Canada,"Household operations, furnishings and equipment",120.6,2.12,0.08
+2015-11-01,Canada,"Household operations, furnishings and equipment",119.8,1.35,-0.66
+2015-12-01,Canada,"Household operations, furnishings and equipment",119.6,1.53,-0.17
+2016-01-01,Canada,"Household operations, furnishings and equipment",120.0,1.69,0.33
+2016-02-01,Canada,"Household operations, furnishings and equipment",121.0,1.77,0.83
+2016-03-01,Canada,"Household operations, furnishings and equipment",121.4,1.68,0.33
+2016-04-01,Canada,"Household operations, furnishings and equipment",121.6,1.59,0.16
+2016-05-01,Canada,"Household operations, furnishings and equipment",122.1,2.01,0.41
+2016-06-01,Canada,"Household operations, furnishings and equipment",122.4,2.0,0.25
+2016-07-01,Canada,"Household operations, furnishings and equipment",122.3,1.83,-0.08
+2016-08-01,Canada,"Household operations, furnishings and equipment",122.2,1.5,-0.08
+2016-09-01,Canada,"Household operations, furnishings and equipment",121.9,1.16,-0.25
+2016-10-01,Canada,"Household operations, furnishings and equipment",122.1,1.24,0.16
+2016-11-01,Canada,"Household operations, furnishings and equipment",121.6,1.5,-0.41
+2016-12-01,Canada,"Household operations, furnishings and equipment",121.3,1.42,-0.25
+2017-01-01,Canada,"Household operations, furnishings and equipment",121.4,1.17,0.08
+2017-02-01,Canada,"Household operations, furnishings and equipment",121.7,0.58,0.25
+2017-03-01,Canada,"Household operations, furnishings and equipment",121.4,0.0,-0.25
+2017-04-01,Canada,"Household operations, furnishings and equipment",122.2,0.49,0.66
+2017-05-01,Canada,"Household operations, furnishings and equipment",122.4,0.25,0.16
+2017-06-01,Canada,"Household operations, furnishings and equipment",122.7,0.25,0.25
+2017-07-01,Canada,"Household operations, furnishings and equipment",122.2,-0.08,-0.41
+2017-08-01,Canada,"Household operations, furnishings and equipment",121.9,-0.25,-0.25
+2017-09-01,Canada,"Household operations, furnishings and equipment",121.4,-0.41,-0.41
+2017-10-01,Canada,"Household operations, furnishings and equipment",122.3,0.16,0.74
+2017-11-01,Canada,"Household operations, furnishings and equipment",122.7,0.9,0.33
+2017-12-01,Canada,"Household operations, furnishings and equipment",120.9,-0.33,-1.47
+2018-01-01,Canada,"Household operations, furnishings and equipment",122.4,0.82,1.24
+2018-02-01,Canada,"Household operations, furnishings and equipment",123.4,1.4,0.82
+2018-03-01,Canada,"Household operations, furnishings and equipment",122.9,1.24,-0.41
+2018-04-01,Canada,"Household operations, furnishings and equipment",123.9,1.39,0.81
+2018-05-01,Canada,"Household operations, furnishings and equipment",122.8,0.33,-0.89
+2018-06-01,Canada,"Household operations, furnishings and equipment",122.6,-0.08,-0.16
+2018-07-01,Canada,"Household operations, furnishings and equipment",123.1,0.74,0.41
+2018-08-01,Canada,"Household operations, furnishings and equipment",122.9,0.82,-0.16
+2018-09-01,Canada,"Household operations, furnishings and equipment",123.0,1.32,0.08
+2018-10-01,Canada,"Household operations, furnishings and equipment",124.0,1.39,0.81
+2018-11-01,Canada,"Household operations, furnishings and equipment",123.8,0.9,-0.16
+2018-12-01,Canada,"Household operations, furnishings and equipment",123.4,2.07,-0.32
+2019-01-01,Canada,"Household operations, furnishings and equipment",123.3,0.74,-0.08
+2019-02-01,Canada,"Household operations, furnishings and equipment",123.6,0.16,0.24
+2019-03-01,Canada,"Household operations, furnishings and equipment",123.5,0.49,-0.08
+2019-04-01,Canada,"Household operations, furnishings and equipment",123.8,-0.08,0.24
+2019-05-01,Canada,"Household operations, furnishings and equipment",123.9,0.9,0.08
+2019-06-01,Canada,"Household operations, furnishings and equipment",124.1,1.22,0.16
+2019-07-01,Canada,"Household operations, furnishings and equipment",123.5,0.32,-0.48
+2019-08-01,Canada,"Household operations, furnishings and equipment",123.5,0.49,0.0
+2019-09-01,Canada,"Household operations, furnishings and equipment",123.6,0.49,0.08
+2019-10-01,Canada,"Household operations, furnishings and equipment",123.8,-0.16,0.16
+2019-11-01,Canada,"Household operations, furnishings and equipment",123.6,-0.16,-0.16
+2019-12-01,Canada,"Household operations, furnishings and equipment",122.9,-0.41,-0.57
+2020-01-01,Canada,"Household operations, furnishings and equipment",122.6,-0.57,-0.24
+2020-02-01,Canada,"Household operations, furnishings and equipment",123.3,-0.24,0.57
+2020-03-01,Canada,"Household operations, furnishings and equipment",123.7,0.16,0.32
+2020-04-01,Canada,"Household operations, furnishings and equipment",124.2,0.32,0.4
+2020-05-01,Canada,"Household operations, furnishings and equipment",123.6,-0.24,-0.48
+2020-06-01,Canada,"Household operations, furnishings and equipment",123.7,-0.32,0.08
+2020-07-01,Canada,"Household operations, furnishings and equipment",124.2,0.57,0.4
+2020-08-01,Canada,"Household operations, furnishings and equipment",124.0,0.4,-0.16
+2020-09-01,Canada,"Household operations, furnishings and equipment",124.0,0.32,0.0
+2020-10-01,Canada,"Household operations, furnishings and equipment",124.3,0.4,0.24
+2020-11-01,Canada,"Household operations, furnishings and equipment",124.3,0.57,0.0
+2020-12-01,Canada,"Household operations, furnishings and equipment",123.6,0.57,-0.56
+2021-01-01,Canada,"Household operations, furnishings and equipment",124.3,1.39,0.57
+2021-02-01,Canada,"Household operations, furnishings and equipment",124.3,0.81,0.0
+2021-03-01,Canada,"Household operations, furnishings and equipment",123.5,-0.16,-0.64
+2021-04-01,Canada,"Household operations, furnishings and equipment",124.7,0.4,0.97
+2021-05-01,Canada,"Household operations, furnishings and equipment",124.7,0.89,0.0
+2021-06-01,Canada,"Household operations, furnishings and equipment",124.8,0.89,0.08
+2021-07-01,Canada,"Household operations, furnishings and equipment",125.6,1.13,0.64
+2021-08-01,Canada,"Household operations, furnishings and equipment",125.8,1.45,0.16
+2021-09-01,Canada,"Household operations, furnishings and equipment",125.9,1.53,0.08
+2021-10-01,Canada,"Household operations, furnishings and equipment",126.5,1.77,0.48
+2021-11-01,Canada,"Household operations, furnishings and equipment",126.3,1.61,-0.16
+2021-12-01,Canada,"Household operations, furnishings and equipment",126.1,2.02,-0.16
+2022-01-01,Canada,"Household operations, furnishings and equipment",126.7,1.93,0.48
+2022-02-01,Canada,"Household operations, furnishings and equipment",127.6,2.65,0.71
+2022-03-01,Canada,"Household operations, furnishings and equipment",129.1,4.53,1.18
+2022-04-01,Canada,"Household operations, furnishings and equipment",129.8,4.09,0.54
+2022-05-01,Canada,"Household operations, furnishings and equipment",131.5,5.45,1.31
+2022-06-01,Canada,"Household operations, furnishings and equipment",131.8,5.61,0.23
+2022-07-01,Canada,"Household operations, furnishings and equipment",131.9,5.02,0.08
+2022-08-01,Canada,"Household operations, furnishings and equipment",132.2,5.09,0.23
+2022-09-01,Canada,"Household operations, furnishings and equipment",132.7,5.4,0.38
+2022-10-01,Canada,"Household operations, furnishings and equipment",132.9,5.06,0.15
+2022-11-01,Canada,"Household operations, furnishings and equipment",132.9,5.23,0.0
+2022-12-01,Canada,"Household operations, furnishings and equipment",131.9,4.6,-0.75
+2023-01-01,Canada,"Household operations, furnishings and equipment",131.4,3.71,-0.38
+2023-02-01,Canada,"Household operations, furnishings and equipment",132.8,4.08,1.07
+2023-03-01,Canada,"Household operations, furnishings and equipment",133.3,3.25,0.38
+2023-04-01,Canada,"Household operations, furnishings and equipment",133.7,3.0,0.3
+2023-05-01,Canada,"Household operations, furnishings and equipment",133.0,1.14,-0.52
+2023-06-01,Canada,"Household operations, furnishings and equipment",132.2,0.3,-0.6
+2023-07-01,Canada,"Household operations, furnishings and equipment",131.8,-0.08,-0.3
+2023-08-01,Canada,"Household operations, furnishings and equipment",132.2,0.0,0.3
+2023-09-01,Canada,"Household operations, furnishings and equipment",131.3,-1.06,-0.68
+2023-10-01,Canada,"Household operations, furnishings and equipment",131.3,-1.2,0.0
+2023-11-01,Canada,"Household operations, furnishings and equipment",130.9,-1.5,-0.3
+2023-12-01,Canada,"Household operations, furnishings and equipment",129.7,-1.67,-0.92
+2024-01-01,Canada,"Household operations, furnishings and equipment",130.8,-0.46,0.85
+2024-02-01,Canada,"Household operations, furnishings and equipment",130.6,-1.66,-0.15
+2024-03-01,Canada,"Household operations, furnishings and equipment",130.2,-2.33,-0.31
+2024-04-01,Canada,"Household operations, furnishings and equipment",130.9,-2.09,0.54
+2024-05-01,Canada,"Household operations, furnishings and equipment",131.0,-1.5,0.08
+2024-06-01,Canada,"Household operations, furnishings and equipment",131.0,-0.91,0.0
+2024-07-01,Canada,"Household operations, furnishings and equipment",131.7,-0.08,0.53
+2024-08-01,Canada,"Household operations, furnishings and equipment",131.2,-0.76,-0.38
+2024-09-01,Canada,"Household operations, furnishings and equipment",131.0,-0.23,-0.15
+2024-10-01,Canada,"Household operations, furnishings and equipment",131.2,-0.08,0.15
+2024-11-01,Canada,"Household operations, furnishings and equipment",130.0,-0.69,-0.91
+2024-12-01,Canada,"Household operations, furnishings and equipment",128.6,-0.85,-1.08
+2025-01-01,Canada,"Household operations, furnishings and equipment",130.5,-0.23,1.48
+2025-02-01,Canada,"Household operations, furnishings and equipment",131.7,0.84,0.92
+2025-03-01,Canada,"Household operations, furnishings and equipment",131.3,0.84,-0.3
+2025-04-01,Canada,"Household operations, furnishings and equipment",132.4,1.15,0.84
+2025-05-01,Canada,"Household operations, furnishings and equipment",133.1,1.6,0.53
+2025-06-01,Canada,"Household operations, furnishings and equipment",132.9,1.45,-0.15
+2025-07-01,Canada,"Household operations, furnishings and equipment",133.5,1.37,0.45
+2025-08-01,Canada,"Household operations, furnishings and equipment",133.9,2.06,0.3
+2025-09-01,Canada,"Household operations, furnishings and equipment",134.1,2.37,0.15
+2025-10-01,Canada,"Household operations, furnishings and equipment",135.0,2.9,0.67
+2025-11-01,Canada,"Household operations, furnishings and equipment",134.3,3.31,-0.52
+2025-12-01,Canada,"Household operations, furnishings and equipment",133.2,3.58,-0.82
+2026-01-01,Canada,"Household operations, furnishings and equipment",133.7,2.45,0.38
+2026-02-01,Canada,"Household operations, furnishings and equipment",133.3,1.21,-0.3
+2026-03-01,Canada,"Household operations, furnishings and equipment",132.1,0.61,-0.9
+2026-04-01,Canada,"Household operations, furnishings and equipment",132.9,0.38,0.61
+2026-05-01,Canada,"Household operations, furnishings and equipment",132.9,-0.15,0.0
+2026-06-01,Canada,"Household operations, furnishings and equipment",132.6,-0.23,-0.23
+2026-07-01,Canada,"Household operations, furnishings and equipment",134.0,0.37,1.06
+2026-08-01,Canada,"Household operations, furnishings and equipment",134.4,0.37,0.3
+2026-09-01,Canada,"Household operations, furnishings and equipment",134.7,0.45,0.22
+2026-10-01,Canada,"Household operations, furnishings and equipment",135.2,0.15,0.37
+2026-11-01,Canada,"Household operations, furnishings and equipment",135.0,0.52,-0.15
+2015-01-01,Canada,"Recreation, education and reading",105.6,0.86,-0.47
+2015-02-01,Canada,"Recreation, education and reading",107.9,1.41,2.18
+2015-03-01,Canada,"Recreation, education and reading",108.7,2.07,0.74
+2015-04-01,Canada,"Recreation, education and reading",107.7,1.41,-0.92
+2015-05-01,Canada,"Recreation, education and reading",109.9,1.95,2.04
+2015-06-01,Canada,"Recreation, education and reading",110.6,2.22,0.64
+2015-07-01,Canada,"Recreation, education and reading",111.2,2.11,0.54
+2015-08-01,Canada,"Recreation, education and reading",111.7,2.1,0.45
+2015-09-01,Canada,"Recreation, education and reading",112.3,2.46,0.54
+2015-10-01,Canada,"Recreation, education and reading",110.8,1.93,-1.34
+2015-11-01,Canada,"Recreation, education and reading",108.8,1.87,-1.81
+2015-12-01,Canada,"Recreation, education and reading",107.9,1.7,-0.83
+2016-01-01,Canada,"Recreation, education and reading",107.9,2.18,0.0
+2016-02-01,Canada,"Recreation, education and reading",109.6,1.58,1.58
+2016-03-01,Canada,"Recreation, education and reading",110.9,2.02,1.19
+2016-04-01,Canada,"Recreation, education and reading",110.3,2.41,-0.54
+2016-05-01,Canada,"Recreation, education and reading",111.7,1.64,1.27
+2016-06-01,Canada,"Recreation, education and reading",112.0,1.27,0.27
+2016-07-01,Canada,"Recreation, education and reading",113.3,1.89,1.16
+2016-08-01,Canada,"Recreation, education and reading",112.9,1.07,-0.35
+2016-09-01,Canada,"Recreation, education and reading",113.8,1.34,0.8
+2016-10-01,Canada,"Recreation, education and reading",112.4,1.44,-1.23
+2016-11-01,Canada,"Recreation, education and reading",111.1,2.11,-1.16
+2016-12-01,Canada,"Recreation, education and reading",110.2,2.13,-0.81
+2017-01-01,Canada,"Recreation, education and reading",111.3,3.15,1.0
+2017-02-01,Canada,"Recreation, education and reading",113.2,3.28,1.71
+2017-03-01,Canada,"Recreation, education and reading",114.9,3.61,1.5
+2017-04-01,Canada,"Recreation, education and reading",113.9,3.26,-0.87
+2017-05-01,Canada,"Recreation, education and reading",114.5,2.51,0.53
+2017-06-01,Canada,"Recreation, education and reading",114.9,2.59,0.35
+2017-07-01,Canada,"Recreation, education and reading",115.8,2.21,0.78
+2017-08-01,Canada,"Recreation, education and reading",115.3,2.13,-0.43
+2017-09-01,Canada,"Recreation, education and reading",116.2,2.11,0.78
+2017-10-01,Canada,"Recreation, education and reading",114.1,1.51,-1.81
+2017-11-01,Canada,"Recreation, education and reading",113.0,1.71,-0.96
+2017-12-01,Canada,"Recreation, education and reading",111.2,0.91,-1.59
+2018-01-01,Canada,"Recreation, education and reading",111.8,0.45,0.54
+2018-02-01,Canada,"Recreation, education and reading",114.1,0.8,2.06
+2018-03-01,Canada,"Recreation, education and reading",116.4,1.31,2.02
+2018-04-01,Canada,"Recreation, education and reading",113.7,-0.18,-2.32
+2018-05-01,Canada,"Recreation, education and reading",116.5,1.75,2.46
+2018-06-01,Canada,"Recreation, education and reading",115.6,0.61,-0.77
+2018-07-01,Canada,"Recreation, education and reading",117.9,1.81,1.99
+2018-08-01,Canada,"Recreation, education and reading",117.5,1.91,-0.34
+2018-09-01,Canada,"Recreation, education and reading",117.0,0.69,-0.43
+2018-10-01,Canada,"Recreation, education and reading",116.1,1.75,-0.77
+2018-11-01,Canada,"Recreation, education and reading",114.3,1.15,-1.55
+2018-12-01,Canada,"Recreation, education and reading",112.9,1.53,-1.22
+2019-01-01,Canada,"Recreation, education and reading",113.3,1.34,0.35
+2019-02-01,Canada,"Recreation, education and reading",115.2,0.96,1.68
+2019-03-01,Canada,"Recreation, education and reading",116.6,0.17,1.22
+2019-04-01,Canada,"Recreation, education and reading",115.8,1.85,-0.69
+2019-05-01,Canada,"Recreation, education and reading",118.6,1.8,2.42
+2019-06-01,Canada,"Recreation, education and reading",117.9,1.99,-0.59
+2019-07-01,Canada,"Recreation, education and reading",121.1,2.71,2.71
+2019-08-01,Canada,"Recreation, education and reading",119.8,1.96,-1.07
+2019-09-01,Canada,"Recreation, education and reading",118.0,0.85,-1.5
+2019-10-01,Canada,"Recreation, education and reading",117.6,1.29,-0.34
+2019-11-01,Canada,"Recreation, education and reading",114.5,0.17,-2.64
+2019-12-01,Canada,"Recreation, education and reading",113.2,0.27,-1.14
+2020-01-01,Canada,"Recreation, education and reading",113.0,-0.26,-0.18
+2020-02-01,Canada,"Recreation, education and reading",116.0,0.69,2.65
+2020-03-01,Canada,"Recreation, education and reading",116.0,-0.51,0.0
+2020-04-01,Canada,"Recreation, education and reading",115.0,-0.69,-0.86
+2020-05-01,Canada,"Recreation, education and reading",115.5,-2.61,0.43
+2020-06-01,Canada,"Recreation, education and reading",116.3,-1.36,0.69
+2020-07-01,Canada,"Recreation, education and reading",116.3,-3.96,0.0
+2020-08-01,Canada,"Recreation, education and reading",116.1,-3.09,-0.17
+2020-09-01,Canada,"Recreation, education and reading",116.6,-1.19,0.43
+2020-10-01,Canada,"Recreation, education and reading",116.1,-1.28,-0.43
+2020-11-01,Canada,"Recreation, education and reading",115.6,0.96,-0.43
+2020-12-01,Canada,"Recreation, education and reading",115.5,2.03,-0.09
+2021-01-01,Canada,"Recreation, education and reading",116.3,2.92,0.69
+2021-02-01,Canada,"Recreation, education and reading",116.1,0.09,-0.17
+2021-03-01,Canada,"Recreation, education and reading",116.4,0.34,0.26
+2021-04-01,Canada,"Recreation, education and reading",116.8,1.57,0.34
+2021-05-01,Canada,"Recreation, education and reading",117.6,1.82,0.68
+2021-06-01,Canada,"Recreation, education and reading",118.0,1.46,0.34
+2021-07-01,Canada,"Recreation, education and reading",119.7,2.92,1.44
+2021-08-01,Canada,"Recreation, education and reading",118.6,2.15,-0.92
+2021-09-01,Canada,"Recreation, education and reading",119.0,2.06,0.34
+2021-10-01,Canada,"Recreation, education and reading",120.1,3.45,0.92
+2021-11-01,Canada,"Recreation, education and reading",118.5,2.51,-1.33
+2021-12-01,Canada,"Recreation, education and reading",117.7,1.9,-0.68
+2022-01-01,Canada,"Recreation, education and reading",119.2,2.49,1.27
+2022-02-01,Canada,"Recreation, education and reading",120.9,4.13,1.43
+2022-03-01,Canada,"Recreation, education and reading",123.1,5.76,1.82
+2022-04-01,Canada,"Recreation, education and reading",121.6,4.11,-1.22
+2022-05-01,Canada,"Recreation, education and reading",123.9,5.36,1.89
+2022-06-01,Canada,"Recreation, education and reading",125.3,6.19,1.13
+2022-07-01,Canada,"Recreation, education and reading",127.1,6.18,1.44
+2022-08-01,Canada,"Recreation, education and reading",125.4,5.73,-1.34
+2022-09-01,Canada,"Recreation, education and reading",125.2,5.21,-0.16
+2022-10-01,Canada,"Recreation, education and reading",125.0,4.08,-0.16
+2022-11-01,Canada,"Recreation, education and reading",123.4,4.14,-1.28
+2022-12-01,Canada,"Recreation, education and reading",121.7,3.4,-1.38
+2023-01-01,Canada,"Recreation, education and reading",122.6,2.85,0.74
+2023-02-01,Canada,"Recreation, education and reading",123.7,2.32,0.9
+2023-03-01,Canada,"Recreation, education and reading",125.1,1.62,1.13
+2023-04-01,Canada,"Recreation, education and reading",125.4,3.12,0.24
+2023-05-01,Canada,"Recreation, education and reading",127.8,3.15,1.91
+2023-06-01,Canada,"Recreation, education and reading",126.8,1.2,-0.78
+2023-07-01,Canada,"Recreation, education and reading",129.4,1.81,2.05
+2023-08-01,Canada,"Recreation, education and reading",128.2,2.23,-0.93
+2023-09-01,Canada,"Recreation, education and reading",127.5,1.84,-0.55
+2023-10-01,Canada,"Recreation, education and reading",128.6,2.88,0.86
+2023-11-01,Canada,"Recreation, education and reading",128.1,3.81,-0.39
+2023-12-01,Canada,"Recreation, education and reading",123.8,1.73,-3.36
+2024-01-01,Canada,"Recreation, education and reading",123.0,0.33,-0.65
+2024-02-01,Canada,"Recreation, education and reading",125.0,1.05,1.63
+2024-03-01,Canada,"Recreation, education and reading",127.5,1.92,2.0
+2024-04-01,Canada,"Recreation, education and reading",126.6,0.96,-0.71
+2024-05-01,Canada,"Recreation, education and reading",129.5,1.33,2.29
+2024-06-01,Canada,"Recreation, education and reading",127.6,0.63,-1.47
+2024-07-01,Canada,"Recreation, education and reading",129.1,-0.23,1.18
+2024-08-01,Canada,"Recreation, education and reading",128.0,-0.16,-0.85
+2024-09-01,Canada,"Recreation, education and reading",127.5,0.0,-0.39
+2024-10-01,Canada,"Recreation, education and reading",127.5,-0.86,0.0
+2024-11-01,Canada,"Recreation, education and reading",126.9,-0.94,-0.47
+2024-12-01,Canada,"Recreation, education and reading",126.0,1.78,-0.71
+2025-01-01,Canada,"Recreation, education and reading",125.3,1.87,-0.56
+2025-02-01,Canada,"Recreation, education and reading",129.6,3.68,3.43
+2025-03-01,Canada,"Recreation, education and reading",128.6,0.86,-0.77
+2025-04-01,Canada,"Recreation, education and reading",128.4,1.42,-0.16
+2025-05-01,Canada,"Recreation, education and reading",130.6,0.85,1.71
+2025-06-01,Canada,"Recreation, education and reading",129.6,1.57,-0.77
+2025-07-01,Canada,"Recreation, education and reading",130.3,0.93,0.54
+2025-08-01,Canada,"Recreation, education and reading",128.7,0.55,-1.23
+2025-09-01,Canada,"Recreation, education and reading",129.6,1.65,0.7
+2025-10-01,Canada,"Recreation, education and reading",130.0,1.96,0.31
+2025-11-01,Canada,"Recreation, education and reading",127.4,0.39,-2.0
+2025-12-01,Canada,"Recreation, education and reading",126.2,0.16,-0.94
+2026-01-01,Canada,"Recreation, education and reading",126.6,1.04,0.32
+2026-02-01,Canada,"Recreation, education and reading",130.2,0.46,2.84
+2026-03-01,Canada,"Recreation, education and reading",132.0,2.64,1.38
+2026-04-01,Canada,"Recreation, education and reading",129.7,1.01,-1.74
+2026-05-01,Canada,"Recreation, education and reading",134.3,2.83,3.55
+2026-06-01,Canada,"Recreation, education and reading",134.5,3.78,0.15
+2026-07-01,Canada,"Recreation, education and reading",136.0,4.37,1.12
+2026-08-01,Canada,"Recreation, education and reading",135.9,5.59,-0.07
+2026-09-01,Canada,"Recreation, education and reading",135.6,4.63,-0.22
+2026-10-01,Canada,"Recreation, education and reading",135.5,4.23,-0.07
+2026-11-01,Canada,"Recreation, education and reading",131.9,3.53,-2.66
+2015-01-01,Canada,Shelter,133.1,1.99,0.08
+2015-02-01,Canada,Shelter,133.1,1.84,0.0
+2015-03-01,Canada,Shelter,133.3,1.45,0.15
+2015-04-01,Canada,Shelter,133.1,0.53,-0.15
+2015-05-01,Canada,Shelter,133.2,0.45,0.08
+2015-06-01,Canada,Shelter,133.5,0.98,0.23
+2015-07-01,Canada,Shelter,133.8,0.9,0.22
+2015-08-01,Canada,Shelter,133.9,1.13,0.07
+2015-09-01,Canada,Shelter,133.9,1.06,0.0
+2015-10-01,Canada,Shelter,134.3,1.13,0.3
+2015-11-01,Canada,Shelter,134.4,1.2,0.07
+2015-12-01,Canada,Shelter,134.5,1.13,0.07
+2016-01-01,Canada,Shelter,134.6,1.13,0.07
+2016-02-01,Canada,Shelter,134.7,1.2,0.07
+2016-03-01,Canada,Shelter,134.8,1.13,0.07
+2016-04-01,Canada,Shelter,134.9,1.35,0.07
+2016-05-01,Canada,Shelter,135.1,1.43,0.15
+2016-06-01,Canada,Shelter,135.6,1.57,0.37
+2016-07-01,Canada,Shelter,136.0,1.64,0.29
+2016-08-01,Canada,Shelter,136.2,1.72,0.15
+2016-09-01,Canada,Shelter,136.2,1.72,0.0
+2016-10-01,Canada,Shelter,136.9,1.94,0.51
+2016-11-01,Canada,Shelter,137.2,2.08,0.22
+2016-12-01,Canada,Shelter,137.3,2.08,0.07
+2017-01-01,Canada,Shelter,137.8,2.38,0.36
+2017-02-01,Canada,Shelter,137.6,2.15,-0.15
+2017-03-01,Canada,Shelter,137.7,2.15,0.07
+2017-04-01,Canada,Shelter,137.9,2.22,0.15
+2017-05-01,Canada,Shelter,137.7,1.92,-0.15
+2017-06-01,Canada,Shelter,137.8,1.62,0.07
+2017-07-01,Canada,Shelter,137.7,1.25,-0.07
+2017-08-01,Canada,Shelter,138.0,1.32,0.22
+2017-09-01,Canada,Shelter,138.1,1.4,0.07
+2017-10-01,Canada,Shelter,138.6,1.24,0.36
+2017-11-01,Canada,Shelter,138.9,1.24,0.22
+2017-12-01,Canada,Shelter,139.2,1.38,0.22
+2018-01-01,Canada,Shelter,139.7,1.38,0.36
+2018-02-01,Canada,Shelter,140.0,1.74,0.21
+2018-03-01,Canada,Shelter,140.0,1.67,0.0
+2018-04-01,Canada,Shelter,140.3,1.74,0.21
+2018-05-01,Canada,Shelter,140.4,1.96,0.07
+2018-06-01,Canada,Shelter,140.5,1.96,0.07
+2018-07-01,Canada,Shelter,141.0,2.4,0.36
+2018-08-01,Canada,Shelter,141.2,2.32,0.14
+2018-09-01,Canada,Shelter,141.5,2.46,0.21
+2018-10-01,Canada,Shelter,142.0,2.45,0.35
+2018-11-01,Canada,Shelter,142.3,2.45,0.21
+2018-12-01,Canada,Shelter,142.3,2.23,0.0
+2019-01-01,Canada,Shelter,143.0,2.36,0.49
+2019-02-01,Canada,Shelter,143.4,2.43,0.28
+2019-03-01,Canada,Shelter,143.8,2.71,0.28
+2019-04-01,Canada,Shelter,144.1,2.71,0.21
+2019-05-01,Canada,Shelter,144.2,2.71,0.07
+2019-06-01,Canada,Shelter,144.0,2.49,-0.14
+2019-07-01,Canada,Shelter,144.3,2.34,0.21
+2019-08-01,Canada,Shelter,144.6,2.41,0.21
+2019-09-01,Canada,Shelter,144.8,2.33,0.14
+2019-10-01,Canada,Shelter,145.7,2.61,0.62
+2019-11-01,Canada,Shelter,145.9,2.53,0.14
+2019-12-01,Canada,Shelter,146.3,2.81,0.27
+2020-01-01,Canada,Shelter,146.4,2.38,0.07
+2020-02-01,Canada,Shelter,146.7,2.3,0.2
+2020-03-01,Canada,Shelter,146.5,1.88,-0.14
+2020-04-01,Canada,Shelter,146.0,1.32,-0.34
+2020-05-01,Canada,Shelter,145.6,0.97,-0.27
+2020-06-01,Canada,Shelter,146.4,1.67,0.55
+2020-07-01,Canada,Shelter,146.4,1.46,0.0
+2020-08-01,Canada,Shelter,146.8,1.52,0.27
+2020-09-01,Canada,Shelter,147.3,1.73,0.34
+2020-10-01,Canada,Shelter,148.3,1.78,0.68
+2020-11-01,Canada,Shelter,148.7,1.92,0.27
+2020-12-01,Canada,Shelter,148.7,1.64,0.0
+2021-01-01,Canada,Shelter,148.4,1.37,-0.2
+2021-02-01,Canada,Shelter,148.8,1.43,0.27
+2021-03-01,Canada,Shelter,150.0,2.39,0.81
+2021-04-01,Canada,Shelter,150.7,3.22,0.47
+2021-05-01,Canada,Shelter,151.7,4.19,0.66
+2021-06-01,Canada,Shelter,152.8,4.37,0.73
+2021-07-01,Canada,Shelter,153.5,4.85,0.46
+2021-08-01,Canada,Shelter,153.9,4.84,0.26
+2021-09-01,Canada,Shelter,154.4,4.82,0.32
+2021-10-01,Canada,Shelter,155.4,4.79,0.65
+2021-11-01,Canada,Shelter,155.9,4.84,0.32
+2021-12-01,Canada,Shelter,156.8,5.45,0.58
+2022-01-01,Canada,Shelter,157.6,6.2,0.51
+2022-02-01,Canada,Shelter,158.6,6.59,0.63
+2022-03-01,Canada,Shelter,160.2,6.8,1.01
+2022-04-01,Canada,Shelter,161.9,7.43,1.06
+2022-05-01,Canada,Shelter,163.0,7.45,0.68
+2022-06-01,Canada,Shelter,163.6,7.07,0.37
+2022-07-01,Canada,Shelter,164.2,6.97,0.37
+2022-08-01,Canada,Shelter,164.1,6.63,-0.06
+2022-09-01,Canada,Shelter,164.9,6.8,0.49
+2022-10-01,Canada,Shelter,166.2,6.95,0.79
+2022-11-01,Canada,Shelter,167.2,7.25,0.6
+2022-12-01,Canada,Shelter,167.8,7.02,0.36
+2023-01-01,Canada,Shelter,168.0,6.6,0.12
+2023-02-01,Canada,Shelter,168.3,6.12,0.18
+2023-03-01,Canada,Shelter,168.9,5.43,0.36
+2023-04-01,Canada,Shelter,169.9,4.94,0.59
+2023-05-01,Canada,Shelter,170.6,4.66,0.41
+2023-06-01,Canada,Shelter,171.4,4.77,0.47
+2023-07-01,Canada,Shelter,172.6,5.12,0.7
+2023-08-01,Canada,Shelter,174.0,6.03,0.81
+2023-09-01,Canada,Shelter,174.8,6.0,0.46
+2023-10-01,Canada,Shelter,176.3,6.08,0.86
+2023-11-01,Canada,Shelter,177.1,5.92,0.45
+2023-12-01,Canada,Shelter,177.8,5.96,0.4
+2024-01-01,Canada,Shelter,178.4,6.19,0.34
+2024-02-01,Canada,Shelter,179.2,6.48,0.45
+2024-03-01,Canada,Shelter,179.9,6.51,0.39
+2024-04-01,Canada,Shelter,180.8,6.42,0.5
+2024-05-01,Canada,Shelter,181.5,6.39,0.39
+2024-06-01,Canada,Shelter,182.1,6.24,0.33
+2024-07-01,Canada,Shelter,182.5,5.74,0.22
+2024-08-01,Canada,Shelter,183.3,5.34,0.44
+2024-09-01,Canada,Shelter,183.5,4.98,0.11
+2024-10-01,Canada,Shelter,184.8,4.82,0.71
+2024-11-01,Canada,Shelter,185.3,4.63,0.27
+2024-12-01,Canada,Shelter,185.8,4.5,0.27
+2025-01-01,Canada,Shelter,186.4,4.48,0.32
+2025-02-01,Canada,Shelter,186.7,4.19,0.16
+2025-03-01,Canada,Shelter,187.0,3.95,0.16
+2025-04-01,Canada,Shelter,186.9,3.37,-0.05
+2025-05-01,Canada,Shelter,186.9,2.98,0.0
+2025-06-01,Canada,Shelter,187.3,2.86,0.21
+2025-07-01,Canada,Shelter,187.9,2.96,0.32
+2025-08-01,Canada,Shelter,188.0,2.56,0.05
+2025-09-01,Canada,Shelter,188.2,2.56,0.11
+2025-10-01,Canada,Shelter,189.4,2.49,0.64
+2025-11-01,Canada,Shelter,189.6,2.32,0.11
+2025-12-01,Canada,Shelter,189.7,2.1,0.05
+2026-01-01,Canada,Shelter,189.6,1.72,-0.05
+2026-02-01,Canada,Shelter,189.5,1.5,-0.05
+2026-03-01,Canada,Shelter,190.1,1.66,0.32
+2026-04-01,Canada,Shelter,190.2,1.77,0.05
+2026-05-01,Canada,Shelter,190.1,1.71,-0.05
+2026-06-01,Canada,Shelter,190.2,1.55,0.05
+2026-07-01,Canada,Shelter,190.3,1.28,0.05
+2026-08-01,Canada,Shelter,190.9,1.54,0.32
+2026-09-01,Canada,Shelter,191.5,1.75,0.31
+2026-10-01,Canada,Shelter,192.1,1.43,0.31
+2026-11-01,Canada,Shelter,192.3,1.42,0.1
+2015-01-01,Canada,Transportation,122.4,-5.26,-2.0
+2015-02-01,Canada,Transportation,124.3,-4.97,1.55
+2015-03-01,Canada,Transportation,126.6,-3.87,1.85
+2015-04-01,Canada,Transportation,126.6,-4.24,0.0
+2015-05-01,Canada,Transportation,128.0,-3.54,1.11
+2015-06-01,Canada,Transportation,129.6,-2.63,1.25
+2015-07-01,Canada,Transportation,129.2,-1.75,-0.31
+2015-08-01,Canada,Transportation,127.8,-2.29,-1.08
+2015-09-01,Canada,Transportation,125.4,-3.54,-1.88
+2015-10-01,Canada,Transportation,125.8,-3.16,0.32
+2015-11-01,Canada,Transportation,126.3,-1.1,0.4
+2015-12-01,Canada,Transportation,125.6,0.56,-0.55
+2016-01-01,Canada,Transportation,125.1,2.21,-0.4
+2016-02-01,Canada,Transportation,123.7,-0.48,-1.12
+2016-03-01,Canada,Transportation,125.3,-1.03,1.29
+2016-04-01,Canada,Transportation,127.8,0.95,2.0
+2016-05-01,Canada,Transportation,129.4,1.09,1.25
+2016-06-01,Canada,Transportation,131.0,1.08,1.24
+2016-07-01,Canada,Transportation,128.9,-0.23,-1.6
+2016-08-01,Canada,Transportation,128.2,0.31,-0.54
+2016-09-01,Canada,Transportation,128.3,2.31,0.08
+2016-10-01,Canada,Transportation,129.6,3.02,1.01
+2016-11-01,Canada,Transportation,128.1,1.43,-1.16
+2016-12-01,Canada,Transportation,129.4,3.03,1.01
+2017-01-01,Canada,Transportation,133.0,6.31,2.78
+2017-02-01,Canada,Transportation,131.9,6.63,-0.83
+2017-03-01,Canada,Transportation,131.1,4.63,-0.61
+2017-04-01,Canada,Transportation,133.2,4.23,1.6
+2017-05-01,Canada,Transportation,132.3,2.24,-0.68
+2017-06-01,Canada,Transportation,131.8,0.61,-0.38
+2017-07-01,Canada,Transportation,131.3,1.86,-0.38
+2017-08-01,Canada,Transportation,131.8,2.81,0.38
+2017-09-01,Canada,Transportation,133.2,3.82,1.06
+2017-10-01,Canada,Transportation,133.5,3.01,0.23
+2017-11-01,Canada,Transportation,135.7,5.93,1.65
+2017-12-01,Canada,Transportation,135.7,4.87,0.0
+2018-01-01,Canada,Transportation,137.2,3.16,1.11
+2018-02-01,Canada,Transportation,137.7,4.4,0.36
+2018-03-01,Canada,Transportation,138.0,5.26,0.22
+2018-04-01,Canada,Transportation,139.5,4.73,1.09
+2018-05-01,Canada,Transportation,139.7,5.59,0.14
+2018-06-01,Canada,Transportation,140.5,6.6,0.57
+2018-07-01,Canada,Transportation,142.0,8.15,1.07
+2018-08-01,Canada,Transportation,141.3,7.21,-0.49
+2018-09-01,Canada,Transportation,138.4,3.9,-2.05
+2018-10-01,Canada,Transportation,139.3,4.34,0.65
+2018-11-01,Canada,Transportation,137.1,1.03,-1.58
+2018-12-01,Canada,Transportation,138.0,1.69,0.66
+2019-01-01,Canada,Transportation,136.6,-0.44,-1.01
+2019-02-01,Canada,Transportation,137.9,0.15,0.95
+2019-03-01,Canada,Transportation,140.6,1.88,1.96
+2019-04-01,Canada,Transportation,143.0,2.51,1.71
+2019-05-01,Canada,Transportation,144.0,3.08,0.7
+2019-06-01,Canada,Transportation,142.7,1.57,-0.9
+2019-07-01,Canada,Transportation,144.2,1.55,1.05
+2019-08-01,Canada,Transportation,143.3,1.42,-0.62
+2019-09-01,Canada,Transportation,140.3,1.37,-2.09
+2019-10-01,Canada,Transportation,141.3,1.44,0.71
+2019-11-01,Canada,Transportation,141.5,3.21,0.14
+2019-12-01,Canada,Transportation,143.1,3.7,1.13
+2020-01-01,Canada,Transportation,143.4,4.98,0.21
+2020-02-01,Canada,Transportation,144.0,4.42,0.42
+2020-03-01,Canada,Transportation,138.9,-1.21,-3.54
+2020-04-01,Canada,Transportation,136.7,-4.41,-1.58
+2020-05-01,Canada,Transportation,139.7,-2.99,2.19
+2020-06-01,Canada,Transportation,142.8,0.07,2.22
+2020-07-01,Canada,Transportation,142.8,-0.97,0.0
+2020-08-01,Canada,Transportation,141.5,-1.26,-0.91
+2020-09-01,Canada,Transportation,140.4,0.07,-0.78
+2020-10-01,Canada,Transportation,141.1,-0.14,0.5
+2020-11-01,Canada,Transportation,141.3,-0.14,0.14
+2020-12-01,Canada,Transportation,142.3,-0.56,0.71
+2021-01-01,Canada,Transportation,144.9,1.05,1.83
+2021-02-01,Canada,Transportation,147.1,2.15,1.52
+2021-03-01,Canada,Transportation,148.8,7.13,1.16
+2021-04-01,Canada,Transportation,149.5,9.36,0.47
+2021-05-01,Canada,Transportation,150.3,7.59,0.54
+2021-06-01,Canada,Transportation,150.8,5.6,0.33
+2021-07-01,Canada,Transportation,152.2,6.58,0.93
+2021-08-01,Canada,Transportation,153.8,8.69,1.05
+2021-09-01,Canada,Transportation,153.2,9.12,-0.39
+2021-10-01,Canada,Transportation,155.4,10.13,1.44
+2021-11-01,Canada,Transportation,155.4,9.98,0.0
+2021-12-01,Canada,Transportation,154.9,8.85,-0.32
+2022-01-01,Canada,Transportation,156.9,8.28,1.29
+2022-02-01,Canada,Transportation,159.9,8.7,1.91
+2022-03-01,Canada,Transportation,165.5,11.22,3.5
+2022-04-01,Canada,Transportation,166.3,11.24,0.48
+2022-05-01,Canada,Transportation,172.2,14.57,3.55
+2022-06-01,Canada,Transportation,176.2,16.84,2.32
+2022-07-01,Canada,Transportation,174.1,14.39,-1.19
+2022-08-01,Canada,Transportation,169.7,10.34,-2.53
+2022-09-01,Canada,Transportation,166.5,8.68,-1.89
+2022-10-01,Canada,Transportation,170.1,9.46,2.16
+2022-11-01,Canada,Transportation,168.6,8.49,-0.88
+2022-12-01,Canada,Transportation,164.2,6.0,-2.61
+2023-01-01,Canada,Transportation,165.4,5.42,0.73
+2023-02-01,Canada,Transportation,164.8,3.06,-0.36
+2023-03-01,Canada,Transportation,166.0,0.3,0.73
+2023-04-01,Canada,Transportation,168.5,1.32,1.51
+2023-05-01,Canada,Transportation,168.1,-2.38,-0.24
+2023-06-01,Canada,Transportation,170.2,-3.41,1.25
+2023-07-01,Canada,Transportation,172.4,-0.98,1.29
+2023-08-01,Canada,Transportation,173.6,2.3,0.7
+2023-09-01,Canada,Transportation,171.9,3.24,-0.98
+2023-10-01,Canada,Transportation,169.5,-0.35,-1.4
+2023-11-01,Canada,Transportation,168.5,-0.06,-0.59
+2023-12-01,Canada,Transportation,169.5,3.23,0.59
+2024-01-01,Canada,Transportation,167.4,1.21,-1.24
+2024-02-01,Canada,Transportation,168.5,2.25,0.66
+2024-03-01,Canada,Transportation,171.0,3.01,1.48
+2024-04-01,Canada,Transportation,173.8,3.15,1.64
+2024-05-01,Canada,Transportation,173.9,3.45,0.06
+2024-06-01,Canada,Transportation,173.6,2.0,-0.17
+2024-07-01,Canada,Transportation,175.9,2.03,1.32
+2024-08-01,Canada,Transportation,173.5,-0.06,-1.36
+2024-09-01,Canada,Transportation,169.3,-1.51,-2.42
+2024-10-01,Canada,Transportation,169.9,0.24,0.35
+2024-11-01,Canada,Transportation,170.4,1.13,0.29
+2024-12-01,Canada,Transportation,173.4,2.3,1.76
+2025-01-01,Canada,Transportation,173.1,3.41,-0.17
+2025-02-01,Canada,Transportation,173.6,3.03,0.29
+2025-03-01,Canada,Transportation,173.1,1.23,-0.29
+2025-04-01,Canada,Transportation,170.5,-1.9,-1.5
+2025-05-01,Canada,Transportation,171.7,-1.27,0.7
+2025-06-01,Canada,Transportation,172.6,-0.58,0.52
+2025-07-01,Canada,Transportation,173.3,-1.48,0.41
+2025-08-01,Canada,Transportation,172.7,-0.46,-0.35
+2025-09-01,Canada,Transportation,171.8,1.48,-0.52
+2025-10-01,Canada,Transportation,171.1,0.71,-0.41
+2025-11-01,Canada,Transportation,171.6,0.7,0.29
+2025-12-01,Canada,Transportation,172.6,-0.46,0.58
+2026-01-01,Canada,Transportation,170.2,-1.68,-1.39
+2026-02-01,Canada,Transportation,172.2,-0.81,1.18
+2026-03-01,Canada,Transportation,179.5,3.7,4.24
+2026-04-01,Canada,Transportation,183.5,7.62,2.23
+2026-05-01,Canada,Transportation,187.1,8.97,1.96
+2026-06-01,Canada,Transportation,184.2,6.72,-1.55
+2026-07-01,Canada,Transportation,186.8,7.79,1.41
+2026-08-01,Canada,Transportation,185.7,7.53,-0.59
+2026-09-01,Canada,Transportation,186.3,8.44,0.32
+2026-10-01,Canada,Transportation,186.4,8.94,0.05
+2026-11-01,Canada,Transportation,181.0,5.48,-2.9
